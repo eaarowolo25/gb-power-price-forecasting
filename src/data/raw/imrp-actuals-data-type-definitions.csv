@@ -1,0 +1,4 @@
+Field Name,Datatype
+IMRP Date,datetime
+Settlement Period,int
+IMRP Amount (GBP/MWh),"numeric(13,2)"
