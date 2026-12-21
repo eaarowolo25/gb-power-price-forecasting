@@ -37,8 +37,8 @@ def create_prices_table (DATABASE_PATH=DATABASE_PATH):
     conn.close()
 
 
-def select_data(date_from: str, date_to: str, DATEBASE_PATH=DATABASE_PATH) -> pd.DataFrame:
-    conn = sqlite3.connect(DATABASE_PATH)
+def select_data(date_from: str, date_to: str, path=DATABASE_PATH) -> pd.DataFrame:
+    conn = sqlite3.connect(path)
     cursor = conn.cursor()
 
     last_date = datetime.date.fromisoformat(date_to) + datetime.timedelta(days=1)
